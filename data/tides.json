@@ -1,6 +1,6 @@
 {
   "source": "交通部中央氣象署",
-  "fetchedAt": "2026-12-27T21:28:56.759013+08:00",
+  "fetchedAt": "2026-12-28T06:23:30.923528+08:00",
   "timeZone": "Asia/Taipei",
   "heightDatum": "相對當地平均海平面，公分",
   "stations": {
@@ -9,23 +9,6 @@
       "kind": "鄉鎮潮汐預報（非即時測站）",
       "sourceUrl": "https://www.cwa.gov.tw/V8/C/M/Fishery/tide_30day_MOD/T500022.html",
       "days": {
-        "2026-12-27": [
-          {
-            "type": "乾潮",
-            "time": "06:44",
-            "heightCm": -138
-          },
-          {
-            "type": "滿潮",
-            "time": "13:00",
-            "heightCm": 106
-          },
-          {
-            "type": "乾潮",
-            "time": "19:44",
-            "heightCm": -57
-          }
-        ],
         "2026-12-28": [
           {
             "type": "滿潮",
@@ -665,6 +648,28 @@
             "time": "20:06",
             "heightCm": -93
           }
+        ],
+        "2027-01-27": [
+          {
+            "type": "滿潮",
+            "time": "01:23",
+            "heightCm": 83
+          },
+          {
+            "type": "乾潮",
+            "time": "08:13",
+            "heightCm": -109
+          },
+          {
+            "type": "滿潮",
+            "time": "13:56",
+            "heightCm": 90
+          },
+          {
+            "type": "乾潮",
+            "time": "20:47",
+            "heightCm": -97
+          }
         ]
       }
     },
@@ -673,28 +678,6 @@
       "kind": "鄉鎮潮汐預報（非即時測站）",
       "sourceUrl": "https://www.cwa.gov.tw/V8/C/M/Fishery/tide_30day_MOD/T500010.html",
       "days": {
-        "2026-12-27": [
-          {
-            "type": "滿潮",
-            "time": "00:20",
-            "heightCm": 131
-          },
-          {
-            "type": "乾潮",
-            "time": "06:46",
-            "heightCm": -178
-          },
-          {
-            "type": "滿潮",
-            "time": "13:18",
-            "heightCm": 153
-          },
-          {
-            "type": "乾潮",
-            "time": "19:26",
-            "heightCm": -85
-          }
-        ],
         "2026-12-28": [
           {
             "type": "滿潮",
@@ -1333,6 +1316,28 @@
             "type": "乾潮",
             "time": "19:50",
             "heightCm": -119
+          }
+        ],
+        "2027-01-27": [
+          {
+            "type": "滿潮",
+            "time": "01:46",
+            "heightCm": 136
+          },
+          {
+            "type": "乾潮",
+            "time": "08:04",
+            "heightCm": -139
+          },
+          {
+            "type": "滿潮",
+            "time": "14:16",
+            "heightCm": 143
+          },
+          {
+            "type": "乾潮",
+            "time": "20:35",
+            "heightCm": -121
           }
         ]
       }
